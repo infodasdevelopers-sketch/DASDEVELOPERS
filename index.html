@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Das Developer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            background: #1e3a8a;
+            color: white;
+            padding: 15px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        .hero {
+            background: url('https://images.unsplash.com/photo-1503387762-592deb58ef4e') no-repeat center/cover;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+        }
+
+        section {
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .services, .gallery {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .box {
+            background: #f4f4f4;
+            padding: 20px;
+            width: 250px;
+            border-radius: 10px;
+        }
+
+        .gallery img {
+            width: 250px;
+            border-radius: 10px;
+        }
+
+        footer {
+            background: #111;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media (max-width: 768px) {
+            .services, .gallery {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>Das Developer</h2>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h1>Building Your Dream Project</h1>
+    <p>Quality Construction | Trusted Service | Professional Team</p>
+</div>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>
+        Das Developer is a professional construction company providing 
+        Labour Contract and Turnkey Project services with quality workmanship.
+    </p>
+</section>
+
+<section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+        <div class="box">Residential Construction</div>
+        <div class="box">Commercial Projects</div>
+        <div class="box">Labour Contract</div>
+        <div class="box">Turnkey Projects</div>
+    </div>
+</section>
+
+<section id="gallery">
+    <h2>Project Gallery</h2>
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e">
+        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab">
+        <img src="https://images.unsplash.com/photo-1529429611273-ec4c5e4e6f02">
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>📍 Ekamalipur, West Medinipur, W.B – 721426</p>
+    <p>📞 +91 8494868467</p>
+    <p>📧 jhantudas30@gmail.com</p>
+</section>
+
+<footer>
+    <p>© 2026 Das Developer. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
